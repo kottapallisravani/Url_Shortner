@@ -1,0 +1,22 @@
+{
+  "name": "sravani",
+  "version": "1.0.0",
+  "description": "example",
+  "main": "event_module.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "sravani"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
